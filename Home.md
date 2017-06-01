@@ -70,7 +70,7 @@
   PC operator, tech support
 
 
-#### Courses & Certificates
+# Certificates
 * Oracle Database 11g: Workshop Administration I and II
 * Oracle Database 11g: PL/SQL Fundamentals and DPU
 * Oracle Database 11g: SQL Tuning Workshop and perfomance tuning

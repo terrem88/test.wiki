@@ -10,7 +10,7 @@
 
 # Experience and Technology Summary
 
-|  # |     |experience in administration and automation   |
+|  # |    experience in administration and automation   |
 |---:|---|---|
 |  1 | Database|Oracle Database 11g|
 |  2 | Networking  |CCNA, kerio, basic linux routing, microsoft windows server networking |

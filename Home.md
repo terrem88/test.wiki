@@ -72,12 +72,13 @@ Upsmile (november 2014 - december 2016)
 #### "SAT" LLC (2006-2011)
   PC operator, tech support
 
-#### Courses & Certificates
 
+#### Courses & Certificates
 * Oracle Database 11g: Workshop Administration I and II
 * Oracle Database 11g: PL/SQL Fundamentals and DPU
 * Oracle Database 11g: SQL Tuning Workshop and perfomance tuning
 * CCNA (expired)
+
 
 # Education
 2006 – 2012

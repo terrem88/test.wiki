@@ -8,8 +8,6 @@
 - [Linkedin](https://www.linkedin.com/in/%D0%B0%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B9-%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D1%88%D0%B8%D0%BD-b84b7863/)
 
 
-# Professional focus
-
 # Experience and Technology Summary
 
 |  # |     |experience in administration and automation   |
@@ -44,7 +42,6 @@
 * Continuous delivery
 * consulting system administrators from client
 
-Upsmile (november 2014 - december 2016)
 
 
 ### "Sladkaya Gizn" LLC (aug. 2013-nov.2014)
